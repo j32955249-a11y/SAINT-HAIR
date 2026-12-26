@@ -192,7 +192,7 @@ useEffect(() => {
             <Brand />
             <nav aria-label="Nawigacja główna" className="desktop-nav">
               {navItems.map(([label, id]) => (
-                <a key={id} href={`#${id}`}>
+                <a key={id} href={"#" + id}>
                   {label}
                 </a>
               ))}
