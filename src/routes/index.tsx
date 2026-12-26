@@ -292,13 +292,14 @@ useEffect(() => {
     <img
       key={src}
       src={src}
-      alt={`Efekt koloryzacji Saint Hair Poznań ${index + 1}`}
-      fetchPriority={index === 0 ? "high" : "auto"}
-      className={`absolute inset-0 h-full w-full object-cover transition-all duration-1000 ease-in-out ${
-        index === activeSlide
-          ? "opacity-100 scale-100"
-          : "opacity-0 scale-105"
-      }`}
+      alt={"Efekt koloryzacji Saint Hair Poznań " + (index + 1)}
+    fetchPriority={index === 0 ? "high" : "auto"}
+    className={
+      "absolute inset-0 h-full w-full object-cover transition-all duration-1000 ease-in-out " +
+      (index === activeSlide
+        ? "opacity-100 scale-100"
+        : "opacity-0 scale-105")
+    }
     />
   ))}
 </div>
