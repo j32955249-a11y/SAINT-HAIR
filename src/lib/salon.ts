@@ -3,14 +3,14 @@ import { z } from "zod";
 export const salonName = "SAINT HAIR POZNAŃ";
 export const city = "Poznań";
 export const district = "Stare Miasto";
-export const phone = "DO_UZUPEŁNIENIA"; // wpisz numer telefonu salonu
-export const phoneHref = "tel:+48500600700"; // podmień numer
-export const email = "kontakt@sainthair.pl"; // podmień jeśli mają inny
+export const phone = "535358307"; 
+export const phoneHref = "tel:+48535358307"; 
+export const email = "kontakt@sainthair.pl"; 
 export const address = "ul. Piekary 13B/28, 61-823 Poznań (Stare Miasto)";
 export const mapsUrl =
   "https://www.google.com/maps/search/?api=1&query=SAINT+HAIR+Piekary+13B+Pozna%C5%84";
-export const booksyUrl = "https://booksy.com/pl-pl/"; // wklej dokładny link do profilu SAINT HAIR na Booksy
-export const instagramUrl = "https://www.instagram.com/"; // wklej link do ich Instagrama
+export const booksyUrl = "http://sainthairpoznan.booksy.com/a/"; 
+export const instagramUrl = "https://www.instagram.com/saint_hairpoznan"; 
 export const facebookUrl = "https://www.facebook.com/";
 
 export const rating = { score: 5.0, count: 673, source: "Booksy" };
