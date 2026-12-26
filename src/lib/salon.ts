@@ -18,6 +18,7 @@ export const rating = { score: 5.0, count: 673, source: "Booksy" };
 export const heroImages = [
   "/hero-hair.jpg.png",
   "/hero-hair1.jpg.png",
+  "/123.png",
 ];
 export const heroImage = heroImages[0];
 export const hero = {
@@ -25,7 +26,7 @@ export const hero = {
   heading:
     "Twoja chwila, Twoje piękno i włosy, które zachwycają nawet po miesiącach.",
   subheading:
-    "Kameralna przestrzeń w centrum Poznania. Łączymy precyzyjne techniki koloryzacji (Airtouch, Baleyage, Shatush), wiedzę trychologiczną i indywidualne doradztwo — bez pośpiechu i niespodzianek na rachunku.",
+    "Kameralna przestrzeń w centrum Poznania. Łączymy precyzyjne techniki koloryzacji, wiedzę trychologiczną i indywidualne doradztwo — bez pośpiechu i niespodzianek na rachunku.",
   ctaLabel: "Zarezerwuj termin na Booksy",
   fuds: [
     { icon: "shield", text: "Bezpieczna rezerwacja przez Booksy" },
