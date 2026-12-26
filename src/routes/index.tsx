@@ -70,17 +70,17 @@ import { submitContact } from "@/lib/contact.functions";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Salon J. Wujec — Fryzjerstwo, barbering i kosmetologia | Poznań" },
+      { title: "SAINT HAIR Poznań — Fryzjerstwo, barbering i kosmetologia | Poznań" },
       {
         name: "description",
         content:
           "Świetlisty blond i zdrowe włosy bez kompromisów. Salon fryzjerski w Pasażu Rondo, Poznań. Rezerwacja online na Booksy.",
       },
-      { property: "og:title", content: "Salon J. Wujec — Twój styl. Nasza pasja." },
+      { property: "og:title", content: "SAINT HAIR Poznań — Twój styl. Nasza pasja." },
       {
         property: "og:description",
         content:
-          "Fryzjerstwo, barbering i kosmetologia w poznańskim Pasażu Rondo. Umów wizytę na Booksy.",
+          "Fryzjerstwo i kosmetologia. Umów wizytę na Booksy.",
       },
       { property: "og:type", content: "website" },
       { property: "og:image", content: heroImage },
@@ -118,10 +118,10 @@ function Brand({ footer = false }: { footer?: boolean }) {
     <a
       href="#top"
       className={`brand ${footer ? "brand-footer" : ""}`}
-      aria-label="J. Wujec — strona główna"
+      aria-label="SAINT HAIR Poznań — strona główna"
     >
       <span>
-        J. WUJEC<span className="brand-dot">.</span>
+      SAINT HAIR Poznań<span className="brand-dot">.</span>
       </span>
       <small>SALON · POZNAŃ</small>
     </a>
@@ -774,7 +774,7 @@ function SalonPage() {
             </a>
           </div>
           <div className="wrap footer-bottom">
-            <span>© 2026 Salon J. Wujec · Pasaż Rondo, {city}</span>
+            <span>© 2026 SAINT HAIR Poznań, {city}</span>
             <span>FRYZJERSTWO Z CHARAKTEREM.</span>
           </div>
         </footer>
