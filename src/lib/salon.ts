@@ -69,31 +69,36 @@ export const wallOfLove = [
 
 export const testimonials = wallOfLove;
 
-export const painPoints = [
-  {
-    concern:
-      "„Boję się, że kolor po rozjaśnianiu wyjdzie żółty albo zniszczy włosy”",
-    solution:
-      "Specjalizujemy się w zaawansowanych technikach (Airtouch, Shatush, Baleyage) oraz dekoloryzacji Black Off — z dokładnym wywiadem i doborem pigmentu pod Twój naturalny odcień.",
-  },
-  {
-    concern:
-      "„Nie wiem, ile dokładnie zapłacę — ceny na koniec bywają loterią”",
-    solution:
-      "Wszystkie widełki cenowe według długości włosów są jawne już na etapie rezerwacji. Przed rozpoczęciem zabiegu potwierdzamy plan i koszt podczas konsultacji.",
-  },
-  {
-    concern:
-      "„Mój problem ze skórą głowy i wypadaniem włosów jest ignorowany”",
-    solution:
-      "Łączymy fryzjerstwo z wiedzą trychologiczną. Możesz umówić się na pełną konsultację trychologiczną (1 godz.), aby dobrać pielęgnację i zabiegi do realnych potrzeb włosów.",
-  },
-  {
-    concern: "„Nie lubię gwaru i pośpiechu w dużych salonach”",
-    solution:
-      "Saint Hair to kameralna przestrzeń w centrum Poznania. Skupiamy się w 100% na Tobie, żeby wizyta była chwilą wytchnienia od codzienności.",
-  },
-];
+export const painPoints = {
+  heading: "Wiesz, czego się obawiasz przed wizytą u fryzjera. My też.",
+  intro:
+    "Dlatego w Saint Hair stawiamy na dokładny wywiad, wiedzę trychologiczną i jasną wycenę jeszcze przed startem zabiegu.",
+  items: [
+    {
+      problem:
+        "„Boję się, że kolor po rozjaśnianiu wyjdzie żółty albo zniszczy włosy”",
+      solution:
+        "Specjalizujemy się w zaawansowanych technikach (Airtouch, Shatush, Baleyage) oraz dekoloryzacji Black Off — z dokładnym wywiadem i doborem pigmentu pod Twój naturalny odcień.",
+    },
+    {
+      problem:
+        "„Nie wiem, ile dokładnie zapłacę — ceny na koniec bywają loterią”",
+      solution:
+        "Wszystkie widełki cenowe według długości włosów są jawne już na etapie rezerwacji. Przed rozpoczęciem zabiegu potwierdzamy plan i koszt podczas konsultacji.",
+    },
+    {
+      problem:
+        "„Mój problem ze skórą głowy i wypadaniem włosów jest ignorowany”",
+      solution:
+        "Łączymy fryzjerstwo z wiedzą trychologiczną. Możesz umówić się na pełną konsultację trychologiczną (1 godz.), aby dobrać pielęgnację i zabiegi do realnych potrzeb włosów.",
+    },
+    {
+      problem: "„Nie lubię gwaru i pośpiechu w dużych salonach”",
+      solution:
+        "Saint Hair to kameralna przestrzeń w centrum Poznania. Skupiamy się w 100% na Tobie, żeby wizyta była chwilą wytchnienia od codzienności.",
+    },
+  ],
+};
 
 export const serviceCategories = [
   {
