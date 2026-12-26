@@ -217,7 +217,7 @@ useEffect(() => {
           {menuOpen && (
             <nav className="mobile-nav" aria-label="Menu mobilne">
               {navItems.map(([label, id]) => (
-                <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>
+               <a key={id} href={"#" + id} onClick={() => setMenuOpen(false)}>
                   {label}
                   <ArrowUpRight size={16} />
                 </a>
