@@ -627,7 +627,7 @@ alt={"Portret poglądowy – " + person.name}
                     <Mail />
                     <div>
                       <span>NAPISZ</span>
-                      <a className="contact-value" href={`mailto:${email}`}>
+                      <a className="contact-value" href={"mailto:" + email}
                         {email}
                       </a>
                     </div>
