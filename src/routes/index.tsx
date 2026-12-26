@@ -134,7 +134,6 @@ const navItems = [
   ["Usługi", "uslugi"],
   ["Opinie", "opinie"],
   ["Twój stylista", "zespol"],
-```[cite: 13]
   ["FAQ", "faq"],
 ] as const;
 
