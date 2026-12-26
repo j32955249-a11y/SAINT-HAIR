@@ -543,7 +543,7 @@ alt={"Portret poglądowy – " + person.name}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="team-book"
-                      aria-label={`Umów wizytę — ${person.name}`}
+                     aria-label={"Umów wizytę – " + person.name}
                     >
                       Umów wizytę <ArrowUpRight size={17} />
                     </a>
