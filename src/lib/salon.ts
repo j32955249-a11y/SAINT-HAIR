@@ -1,78 +1,97 @@
 import { z } from "zod";
 
+export const salonName = "SAINT HAIR POZNAŃ";
 export const city = "Poznań";
+export const district = "Stare Miasto";
+export const phone = "DO_UZUPEŁNIENIA"; // wpisz numer telefonu salonu
+export const phoneHref = "tel:+48500600700"; // podmień numer
+export const email = "kontakt@sainthair.pl"; // podmień jeśli mają inny
 export const address = "ul. Piekary 13B/28, 61-823 Poznań (Stare Miasto)";
 export const mapsUrl =
-  "https://www.google.com/maps/search/?api=1&query=SAINT+HAIR+Piekary+13B+Poznań";
-export const phone = "535358307"; 
-export const phoneHref = "tel:+48535358307"; 
-export const email = "kontakt@sainthair.pl"; 
-export const booksyUrl = "http://sainthairpoznan.booksy.com/a/"; 
-export const instagramUrl = "https://www.instagram.com/saint_hairpoznan"; 
+  "https://www.google.com/maps/search/?api=1&query=SAINT+HAIR+Piekary+13B+Pozna%C5%84";
+export const booksyUrl = "https://booksy.com/pl-pl/"; // wklej dokładny link do profilu SAINT HAIR na Booksy
+export const instagramUrl = "https://www.instagram.com/"; // wklej link do ich Instagrama
 export const facebookUrl = "https://www.facebook.com/";
 
+export const rating = { score: 5.0, count: 673, source: "Booksy" };
+
 export const heroImage =
-  "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80"; 
+  "https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1400&q=85"; // możesz podmienić na "/hero-hair.jpg" po wrzuceniu do public/
 
 export const hero = {
-  eyebrow: "SALON FRYZJERSKI · STARE MIASTO, POZNAŃ",
-  headline:
+  eyebrow: `Salon fryzjerski · ${district}, ${city}`,
+  heading:
     "Twoja chwila, Twoje piękno i włosy, które zachwycają nawet po miesiącach.",
-  subheadline:
+  subheading:
     "Kameralna przestrzeń w centrum Poznania. Łączymy precyzyjne techniki koloryzacji (Airtouch, Baleyage, Shatush), wiedzę trychologiczną i indywidualne doradztwo — bez pośpiechu i niespodzianek na rachunku.",
-  cta: "Umów wizytę na Booksy",
+  ctaLabel: "Zarezerwuj termin na Booksy",
   fuds: [
-    "Darmowa konsultacja ze stylistą przed zabiegiem",
-    "Kameralne warunki i indywidualne podejście",
-    "Wiedza trychologiczna i jasny cennik",
-  ],
+    { icon: "shield", text: "Bezpieczna rezerwacja przez Booksy" },
+    { icon: "calculator", text: "Darmowa konsultacja i jasny cennik" },
+    { icon: "car", text: "Stare Miasto, ul. Piekary 13B/28" },
+  ] as const,
 };
 
-export const rating = {
-  score: 5.0,
-  count: 673,
-  source: "Booksy",
+export type Testimonial = {
+  name: string;
+  rating: number;
+  text: string;
+  source: string;
 };
-
-export const wallOfLove = [
+export const testimonials: Testimonial[] = [
   {
     name: "Paulina",
-    source: "Booksy",
+    rating: 5,
     text: "Zdecydowanie najlepszy fryzjer! Od lat wracam z ogromną przyjemnością i za każdym razem jestem zachwycona efektem. Blond zawsze wychodzi perfekcyjnie — piękny, naturalny odcień, dokładnie taki, jakiego oczekuję. Pełen profesjonalizm, dbałość o każdy szczegół i świetna atmosfera.",
+    source: "Booksy",
   },
   {
     name: "Paula",
-    source: "Booksy",
+    rating: 5,
     text: "Wspaniała wizyta. Byłam pierwszy raz u pana Eryka, przy okazji wizyty w Poznaniu i byłam zachwycona. Bardzo dokładny wywiad, duża wiedza trychologiczna, doradztwo na wysokim poziomie. Dziękuję jeszcze raz za miłe doświadczenie w kameralnych warunkach.",
+    source: "Booksy",
   },
   {
     name: "Ilona",
-    source: "Booksy",
+    rating: 5,
     text: "Salon bardzo przytulny, jest świetna atmosfera. Stylista bardzo konkretny i rzeczowy. W salonie łączymy przyjemne z pożytecznym — odpoczynek, komfort i piękny efekt koloryzacji.",
+    source: "Booksy",
   },
   {
     name: "Natalia",
-    source: "Booksy",
+    rating: 5,
     text: "Jestem zachwycona efektem, który uzyskaliśmy na pierwszej wizycie. Przemiła atmosfera, profesjonalna wiedza i podejście. Polecam serdecznie i do zobaczenia!",
+    source: "Booksy",
   },
   {
     name: "K. Helena",
-    source: "Booksy",
+    rating: 5,
     text: "Jak zawsze idealnie — zgodnie z oczekiwaniami. Każdy niuans został uwzględniony i finalny efekt jest dla mnie satysfakcjonujący. Atmosfera w salonie wspaniała.",
+    source: "Booksy",
   },
   {
     name: "Kamila",
-    source: "Booksy",
+    rating: 5,
     text: "Bardzo polecam! Pięknie wykonana przemiana z ciemnego czekoladowego brązu na jasny z refleksami.",
+    source: "Booksy",
   },
 ];
 
-export const testimonials = wallOfLove;
+export const wallOfLove = {
+  heading:
+    "Dołącz do 673+ klientek z Poznania, które zaufały Saint Hair.",
+  subheading: "Prawdziwe opinie z Booksy — średnia 5.0 bez filtrowania.",
+};
 
-export const painPoints = {
-  heading: "Wiesz, czego się obawiasz przed wizytą u fryzjera. My też.",
+export type PainPoint = { problem: string; solution: string };
+export const painPoints: {
+  heading: string;
+  intro: string;
+  items: PainPoint[];
+} = {
+  heading: "Znasz te obawy? W Saint Hair rozwiązujemy je na co dzień.",
   intro:
-    "Dlatego w Saint Hair stawiamy na dokładny wywiad, wiedzę trychologiczną i jasną wycenę jeszcze przed startem zabiegu.",
+    "Koloryzacja nie musi oznaczać zniszczonych włosów, a wizyta w salonie — gwaru i niespodziewanego rachunku.",
   items: [
     {
       problem:
@@ -81,8 +100,7 @@ export const painPoints = {
         "Specjalizujemy się w zaawansowanych technikach (Airtouch, Shatush, Baleyage) oraz dekoloryzacji Black Off — z dokładnym wywiadem i doborem pigmentu pod Twój naturalny odcień.",
     },
     {
-      problem:
-        "„Nie wiem, ile dokładnie zapłacę — ceny na koniec bywają loterią”",
+      problem: "„Nigdy nie wiem, ile zapłacę — cena na koniec to loteria”",
       solution:
         "Wszystkie widełki cenowe według długości włosów są jawne już na etapie rezerwacji. Przed rozpoczęciem zabiegu potwierdzamy plan i koszt podczas konsultacji.",
     },
@@ -92,19 +110,17 @@ export const painPoints = {
       solution:
         "Łączymy fryzjerstwo z wiedzą trychologiczną. Możesz umówić się na pełną konsultację trychologiczną (1 godz.), aby dobrać pielęgnację i zabiegi do realnych potrzeb włosów.",
     },
-    {
-      problem: "„Nie lubię gwaru i pośpiechu w dużych salonach”",
-      solution:
-        "Saint Hair to kameralna przestrzeń w centrum Poznania. Skupiamy się w 100% na Tobie, żeby wizyta była chwilą wytchnienia od codzienności.",
-    },
   ],
 };
 
-export const serviceCategories = [
+export type ServiceCategory = {
+  name: string;
+  services: { name: string; duration: string; price: string; note?: string }[];
+};
+export const serviceCategories: ServiceCategory[] = [
   {
-    id: "koloryzacja",
-    label: "Koloryzacje",
-    items: [
+    name: "Koloryzacje",
+    services: [
       {
         name: "Tonowanie / pigmentacja",
         duration: "1–1,5 godz.",
@@ -154,9 +170,8 @@ export const serviceCategories = [
     ],
   },
   {
-    id: "strzyzenie",
-    label: "Strzyżenie i modelowanie",
-    items: [
+    name: "Strzyżenie i modelowanie",
+    services: [
       {
         name: "Strzyżenie damskie + modelowanie (krótkie do ucha)",
         duration: "1 godz.",
@@ -181,9 +196,8 @@ export const serviceCategories = [
     ],
   },
   {
-    id: "zabiegi",
-    label: "Zabiegi na włosy",
-    items: [
+    name: "Zabiegi na włosy",
+    services: [
       {
         name: "Keratynowe prostowanie (średnie)",
         duration: "3 godz. 30 min",
@@ -217,9 +231,8 @@ export const serviceCategories = [
     ],
   },
   {
-    id: "konsultacje",
-    label: "Konsultacje",
-    items: [
+    name: "Konsultacje",
+    services: [
       {
         name: "Konsultacja ze stylistą",
         duration: "15 min",
@@ -235,53 +248,81 @@ export const serviceCategories = [
   },
 ];
 
-export const valueProps = [
+export type ValueProp = { icon: string; title: string; benefit: string };
+export const valueProps: ValueProp[] = [
   {
-    icon: "sparkles",
-    title: "Zaawansowane techniki koloryzacji",
-    description:
-      "Airtouch, Shatush, Baleyage, dekoloryzacje Black Off oraz naprawy nieudanych koloryzacji (SOS).",
-  },
-  {
-    icon: "shield",
-    title: "Ocena 5.0 z 673 opinii",
-    description:
-      "Setki potwierdzonych wizyt na Booksy — klientki wracają za naturalne blondy i dbałość o detale.",
-  },
-  {
-    icon: "award",
+    icon: "flask",
     title: "Wiedza trychologiczna",
-    description:
+    benefit:
       "Dokładny wywiad przed zabiegiem i możliwość pełnej konsultacji trychologicznej na miejscu.",
+  },
+  {
+    icon: "clipboard",
+    title: "Jasny cennik i wycena",
+    benefit:
+      "Przejrzyste widełki według długości włosów. Znasz koszt, zanim zasiądziesz na fotelu.",
   },
   {
     icon: "map",
     title: "Kameralnie w sercu Poznania",
-    description:
-      "Przytulna przestrzeń przy ul. Piekary 13B/28 (Stare Miasto) stworzona z myślą o Twoim komforcie.",
+    benefit:
+      "Przytulna przestrzeń przy ul. Piekary 13B/28 (Stare Miasto) — chwila wytchnienia od codzienności.",
   },
 ];
 
 export const firstVisitSteps = [
   {
-    step: "01",
-    title: "Konsultacja i wywiad",
-    description:
-      "Rozmawiamy o Twoich oczekiwaniach, historii koloryzacji i kondycji włosów — bez pośpiechu.",
+    number: "01",
+    title: "Szybka rezerwacja na Booksy",
+    text: "Wybierz usługę i dogodny termin online. Przy większej zmianie koloru rekomendujemy darmową konsultację.",
   },
   {
-    step: "02",
-    title: "Plan i jasna wycena",
-    description:
-      "Dobieramy technikę (np. Airtouch, Shatush lub tonowanie) i potwierdzamy dokładny koszt przed startem.",
+    number: "02",
+    title: "Konsultacja i jasna wycena",
+    text: "Na miejscu omawiamy Twoje oczekiwania, historię koloryzacji i kondycję włosów, a następnie potwierdzamy koszt przed startem.",
   },
   {
-    step: "03",
+    number: "03",
     title: "Zabieg w kameralnej atmosferze",
-    description:
-      "Relaksujesz się, podczas gdy my dbamy o każdy szczegół koloru, strzyżenia i stylizacji.",
+    text: "Relaksujesz się, podczas gdy my dbamy o każdy szczegół koloru, strzyżenia i stylizacji.",
   },
 ];
+
+export type Faq = { question: string; answer: string };
+export const faq: Faq[] = [
+  {
+    question: "Czy przed pierwszą koloryzacją potrzebna jest konsultacja?",
+    answer:
+      "W przypadku większych zmian (np. dekoloryzacja, Black Off, naprawa koloru) rekomendujemy darmową 15-minutową konsultację ze stylistą, najlepiej umówioną telefonicznie.",
+  },
+  {
+    question: "Czy wykonujecie konsultacje trychologiczne?",
+    answer:
+      "Tak — oferujemy pełną, godzinną konsultację trychologiczną w cenie 150 zł.",
+  },
+  {
+    question: "Jak odwołać lub przesunąć termin?",
+    answer:
+      "Termin możesz wygodnie zmienić lub odwołać bezpośrednio przez aplikację Booksy zgodnie z zasadami anulowania rezerwacji.",
+  },
+  {
+    question: "Gdzie znajduje się salon?",
+    answer:
+      "Znajdziesz nas w samym centrum Poznania (Stare Miasto), przy ul. Piekary 13B/28.",
+  },
+];
+
+export const finalRecap = {
+  heading: "Gotowa na włosy, z których w końcu będziesz w 100% zadowolona?",
+  subheading:
+    "Umów darmową konsultację lub od razu zarezerwuj termin na Booksy — resztę dopasujemy w kameralnej atmosferze.",
+  ctaLabel: "Zarezerwuj wizytę na Booksy",
+  fuds: [
+    "5.0 · 673 opinie na Booksy",
+    "Darmowa konsultacja ze stylistą",
+    "Stare Miasto, ul. Piekary 13B/28",
+  ],
+};
 
 export const team = [
   {
@@ -289,41 +330,10 @@ export const team = [
     role: "Główny Stylista & Kolorysta",
     description:
       "Specjalista od naturalnych blondów, wielotonowych koloryzacji (Airtouch, Shatush, Baleyage) oraz dekoloryzacji. Łączy fryzjerstwo z wiedzą trychologiczną.",
-    photo: "1506794778202-cad84cf45f1d", // podmień na prawdziwe zdjęcie z IG/Booksy jeśli jest
+    photo: "1506794778202-cad84cf45f1d",
     bookingUrl: booksyUrl,
   },
 ];
-
-export const faq = [
-  {
-    q: "Czy przed pierwszą koloryzacją potrzebna jest konsultacja?",
-    a: "W przypadku większych zmian (np. dekoloryzacja, Black Off, naprawa koloru) rekomendujemy darmową 15-minutową konsultację ze stylistą, najlepiej umówioną telefonicznie.",
-  },
-  {
-    q: "Czy wykonujecie konsultacje trychologiczne?",
-    a: "Tak — oferujemy pełną, godzinną konsultację trychologiczną w cenie 150 zł.",
-  },
-  {
-    q: "Jak odwołać lub przesunąć termin wizyty?",
-    a: "Termin możesz wygodnie zmienić lub odwołać bezpośrednio przez aplikację Booksy zgodnie z zasadami anulowania rezerwacji.",
-  },
-  {
-    q: "Gdzie znajduje się salon?",
-    a: "Znajdziesz nas w samym centrum Poznania (Stare Miasto), przy ul. Piekary 13B/28.",
-  },
-];
-
-export const finalRecap = {
-  headline: "Gotowa na włosy, z których w końcu będziesz w 100% zadowolona?",
-  subheadline:
-    "Umów darmową konsultację lub od razu zarezerwuj termin na Booksy — resztę dopasujemy w kameralnej atmosferze.",
-  cta: "Zarezerwuj wizytę na Booksy",
-  fuds: [
-    "5.0 · 673 opinie na Booksy",
-    "Darmowa konsultacja ze stylistą",
-    "Stare Miasto, ul. Piekary 13B/28",
-  ],
-};
 
 export const contactSchema = z.object({
   name: z.string().trim().min(2).max(100),
