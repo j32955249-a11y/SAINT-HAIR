@@ -151,7 +151,14 @@ function SalonPage() {
   const save = useServerFn(submitContact);
   const mutation = useMutation({ mutationFn: save });
   useEffect(() => setReady(true), []);
+const [activeSlide, setActiveSlide] = useState(0);
 
+useEffect(() => {
+  const timer = setInterval(() => {
+    setActiveSlide((prev) => (prev + 1) % heroImages.length);
+  }, 4000);
+  return () => clearInterval(timer);
+}, []);
   const heroRef = useRef<HTMLElement | null>(null);
   const { scrollYProgress } = useScroll({ target: heroRef, offset: ["start start", "end start"] });
   const photoY = useTransform(scrollYProgress, [0, 1], ["0%", "14%"]);
