@@ -146,7 +146,7 @@ const heroEntry = (delay: number) => ({
 function SalonPage() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [ready, setReady] = useState(false);
-  const [specialist, setSpecialist] = useState("Dowolny specjalista");
+  const [specialist, setSpecialist] = useState("Eryk");
   const [activeTab, setActiveTab] = useState(serviceCategories[0].name);
   const save = useServerFn(submitContact);
   const mutation = useMutation({ mutationFn: save });
