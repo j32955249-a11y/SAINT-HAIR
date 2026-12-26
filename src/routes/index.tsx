@@ -529,8 +529,8 @@ useEffect(() => {
                   <StaggerItem key={person.name} className="team-card">
                     <div className="portrait">
                       <img
-                        src={`https://images.unsplash.com/photo-${person.photo}?auto=format&fit=crop&w=600&q=80`}
-                        alt={`Portret poglądowy — ${person.name}`}
+                        src={"https://images.unsplash.com/photo-" + person.photo + "?auto=format&fit=crop&w=600&q=80"}
+alt={"Portret poglądowy – " + person.name}
                         loading="lazy"
                       />
                       <span className="portrait-index">{String(index + 1).padStart(2, "0")}</span>
