@@ -9,15 +9,17 @@ export const email = "kontakt@sainthair.pl";
 export const address = "ul. Piekary 13B/28, 61-823 Poznań (Stare Miasto)";
 export const mapsUrl =
   "https://www.google.com/maps/search/?api=1&query=SAINT+HAIR+Piekary+13B+Pozna%C5%84";
-export const booksyUrl = "http://sainthairpoznan.booksy.com/a/"; 
+export const booksyUrl = "https://sainthairpoznan.booksy.com/a/"; 
 export const instagramUrl = "https://www.instagram.com/saint_hairpoznan"; 
 export const facebookUrl = "https://www.facebook.com/";
 
 export const rating = { score: 5.0, count: 673, source: "Booksy" };
 
-export const heroImage =
-  "/hero-hair.jpg.png"; 
-
+export const heroImages = [
+  "/hero-hair.jpg.png",
+  "/hero-hair1.jpg.png",
+];
+export const heroImage = heroImages[0];
 export const hero = {
   eyebrow: `Salon fryzjerski · ${district}, ${city}`,
   heading:
