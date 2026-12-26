@@ -16,7 +16,7 @@ export const facebookUrl = "https://www.facebook.com/";
 export const rating = { score: 5.0, count: 673, source: "Booksy" };
 
 export const heroImage =
-  "https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1400&q=85"; // możesz podmienić na "/hero-hair.jpg" po wrzuceniu do public/
+  "/hero-hair.jpg"; 
 
 export const hero = {
   eyebrow: `Salon fryzjerski · ${district}, ${city}`,
