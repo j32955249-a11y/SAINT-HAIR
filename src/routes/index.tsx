@@ -286,12 +286,21 @@ useEffect(() => {
                   animate={{ opacity: 1 }}
                   transition={{ duration: 0.7, ease: EASE }}
                 >
-                  <img
-                    className="hero-photo"
-                    src={heroImage}
-                    alt="Efekt koloryzacji — świetlisty blond wykonany w salonie J. Wujec"
-                    fetchPriority="high"
-                  />
+                  <div className="hero-photo relative overflow-hidden">
+  {heroImages.map((src, index) => (
+    <img
+      key={src}
+      src={src}
+      alt={`Efekt koloryzacji Saint Hair Poznań ${index + 1}`}
+      fetchPriority={index === 0 ? "high" : "auto"}
+      className={`absolute inset-0 h-full w-full object-cover transition-all duration-1000 ease-in-out ${
+        index === activeSlide
+          ? "opacity-100 scale-100"
+          : "opacity-0 scale-105"
+      }`}
+    />
+  ))}
+</div>
                 </motion.div>
                 <div className="photo-card">
                   <span className="photo-card-icon">
