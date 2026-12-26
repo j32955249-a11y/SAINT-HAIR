@@ -29,7 +29,7 @@ export const hero = {
 };
 
 export const rating = {
-  score: "5.0",
+  score: 5.0,
   count: 673,
   source: "Booksy",
 };
