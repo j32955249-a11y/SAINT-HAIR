@@ -550,7 +550,7 @@ alt={"Portret poglądowy – " + person.name}
                 ))}
               </StaggerGroup>
               <p className="photo-disclaimer">
-                Portrety są zdjęciami poglądowymi. Poznaj nas osobiście w salonie.
+                Portrety są zdjęciami poglądowymi. Poznaj mnie osobiście w salonie.
               </p>
             </div>
           </section>
@@ -606,7 +606,7 @@ alt={"Portret poglądowy – " + person.name}
                       <p>
                         {address.split(",")[0]}, {city}
                         <br />
-                        61-131 {city}
+                        61-823 {city}
                       </p>
                       <a className="text-link" href={mapsUrl} target="_blank" rel="noreferrer">
                         Wyznacz trasę <ArrowUpRight size={15} />
@@ -626,9 +626,9 @@ alt={"Portret poglądowy – " + person.name}
                     <Mail />
                     <div>
                       <span>NAPISZ</span>
-                      <a className="contact-value" href={"mailto:" + email}
-                        {email}
-                      </a>
+                     <a className="contact-value" href={"mailto:" + email}>
+  {email}
+</a> 
                     </div>
                   </div>
                   <div className="social-area">
