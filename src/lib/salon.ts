@@ -1,312 +1,324 @@
 import { z } from "zod";
 
-export const salonName = "Salon J. Wujec";
 export const city = "Poznań";
-export const district = "Pasaż Rondo";
-export const phone = "537 379 499";
-export const phoneHref = "tel:+48537379499";
-export const email = "kontakt@jwujec.pl";
-export const address = "ul. Zamenhofa 133, Pasaż Rondo, 61-131 Poznań";
-export const mapsUrl = "https://www.google.com/maps/search/?api=1&query=Zamenhofa+133+Pozna%C5%84";
-export const booksyUrl =
-  "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan#ba_s=seo";
-export const instagramUrl = "https://www.instagram.com/jwujec_barber";
-export const facebookUrl = "https://www.facebook.com/J.Wujec";
-
-export const rating = { score: 4.9, count: 2440, source: "Booksy" };
+export const address = "ul. Piekary 13B/28, 61-823 Poznań (Stare Miasto)";
+export const mapsUrl =
+  "https://www.google.com/maps/search/?api=1&query=SAINT+HAIR+Piekary+13B+Poznań";
+export const phone = "535358307"; 
+export const phoneHref = "tel:+48535358307"; 
+export const email = "kontakt@sainthair.pl"; 
+export const booksyUrl = "http://sainthairpoznan.booksy.com/a/"; 
+export const instagramUrl = "https://www.instagram.com/saint_hairpoznan"; 
+export const facebookUrl = "https://www.facebook.com/";
 
 export const heroImage =
-  "https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1400&q=85";
+  "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80"; 
 
 export const hero = {
-  eyebrow: `Salon fryzjerski · ${district}, ${city}`,
-  heading:
-    "Świetlisty blond i zdrowe, miękkie włosy, które wyglądają świetnie nawet po miesiącach.",
-  subheading:
-    "Łączymy precyzyjne techniki koloryzacji, profesjonalne kosmetyki Kevin.Murphy oraz konsultację przed każdym zabiegiem — dzięki temu wychodzisz z kolorem dopasowanym do Ciebie, a nie z poharatanymi włosami i niespodzianką na rachunku.",
-  ctaLabel: "Zarezerwuj termin na Booksy",
+  eyebrow: "SALON FRYZJERSKI · STARE MIASTO, POZNAŃ",
+  headline:
+    "Twoja chwila, Twoje piękno i włosy, które zachwycają nawet po miesiącach.",
+  subheadline:
+    "Kameralna przestrzeń w centrum Poznania. Łączymy precyzyjne techniki koloryzacji (Airtouch, Baleyage, Shatush), wiedzę trychologiczną i indywidualne doradztwo — bez pośpiechu i niespodzianek na rachunku.",
+  cta: "Umów wizytę na Booksy",
   fuds: [
-    { icon: "shield", text: "Bezpieczna rezerwacja przez Booksy" },
-    { icon: "calculator", text: "Indywidualna wycena przed zabiegiem" },
-    { icon: "car", text: "Wygodny parking i łatwy dojazd" },
-  ] as const,
-};
-
-export type Testimonial = { name: string; rating: number; text: string; source: string };
-export const testimonials: Testimonial[] = [
-  {
-    name: "Agnieszka",
-    rating: 5,
-    text: "Kolejna wizyta u Romy i kolejny raz pełne zadowolenie! ❤️ Jak zawsze pełen profesjonalizm, cudowna atmosfera i efekt, który zachwyca! Roma dba o każdy szczegół, a moje włosy wyglądają przepięknie. Po prostu trafiłam w najlepsze ręce! 😍 Romka, dziękuję 😘 Innym paniom z całego serca polecam! ✂️",
-    source: "Booksy",
-  },
-  {
-    name: "Marzena",
-    rating: 5,
-    text: "Salon J. Wujec to cudowne miejsce, fantastyczna atmosfera, bardzo miły i kulturalny personel do tego bardzo utalentowany. Pan Bartek tak mnie przemienił że znajomi mówią że moje włosy wyglądają najlepiej w moim życiu. Gorąco polecam. Jestem bardzo zadowolona",
-    source: "Booksy",
-  },
-  {
-    name: "Paulina",
-    rating: 5,
-    text: "Jak zawsze dokładnie, profesjonalnie i do tego z uśmiechem na ustach 👌🏼😊.",
-    source: "Booksy",
-  },
-  {
-    name: "Agata",
-    rating: 5,
-    text: "Jestem bardzo zadowolona z mojego blondu! ❤️ Kolor zawsze wychodzi pięknie, dokładnie tak, jak lubię, a do tego regularnie zbieram za niego komplementy. Pełen profesjonalizm, świetne wyczucie koloru i dbałość o każdy szczegół. Zdecydowanie polecam! ✨",
-    source: "Booksy",
-  },
-  {
-    name: "Marta",
-    rating: 5,
-    text: "Pierwsza wizyta u Pani Agnieszki i jestem bardzo zadowolona! Pani Agnieszka uważnie mnie wysłuchała i zrobiła dokładnie to, czego oczekiwałam. Profesjonalna, rzeczowa, a przy tym bardzo sympatyczna. Od razu umówiłam się na kolejną wizytę. Zdecydowanie polecam!",
-    source: "Booksy",
-  },
-  {
-    name: "Grazyna",
-    rating: 5,
-    text: "Pełen pakiet u Romy – dobór koloru, koloryzacja, cięcie i pielęgnacja – i wyszłam absolutnie zachwycona. Dobór koloru - zdałam się na Romę i był to strzał w dziesiątkę. Do tego masaż głowy przy pielęgnacji… ostrzegam, grozi natychmiastowym odpłynięciem i chwilową utratą poczucia czasu. Sama Roma to klasa sama w sobie – piękna, sympatyczna i, co u fryzjera jest na wagę złota, ze świetnym wyczuciem balansu. Miło pogada, a potem daje człowiekowi spokojnie pomilczeć i odetchnąć, bez żadnego small talku na siłę. Włosy wyglądają super, głowa zresetowana. Zdecydowanie polecam!",
-    source: "Booksy",
-  },
-];
-
-export const wallOfLove = {
-  heading: "Dołącz do 2440+ klientek i klientów z Poznania, które zaufały naszym kolorystom.",
-  subheading: "Prawdziwe opinie z Booksy — bez filtrowania i bez ukrywania.",
-};
-
-export type PainPoint = { problem: string; solution: string };
-export const painPoints: { heading: string; intro: string; items: PainPoint[] } = {
-  heading: "Znasz te obawy? My rozwiązujemy je na co dzień.",
-  intro:
-    "Rozjaśnianie nie musi oznaczać zniszczonych włosów, a wizyta w salonie — niespodziewanego rachunku.",
-  items: [
-    {
-      problem: "„Boję się, że włosy po rozjaśnianiu będą zniszczone”",
-      solution:
-        "Dochowujemy kondycji włosa: dobrana technika (airtouch, balayage), zabiegi pielęgnacyjne w trakcie koloryzacji i produkty Davines, które chronią strukturę włosa.",
-    },
-    {
-      problem: "„Nigdy nie wiem, ile zapłacę — cena na koniec to loteria”",
-      solution:
-        "Po konsultacji dostajesz konkretną, wiążącą wycenę przed zabiegiem. Bez gwiazdek w cenniku i bez dopłat, o których dowiadujesz się przy kasie.",
-    },
-    {
-      problem: "„Stylista nie słucha, czego ja naprawdę chcę”",
-      solution:
-        "Zaczynamy od rozmowy i pokazania realnych efektów na zdjęciach — decyzję podejmujesz razem ze stylistą, zanim zaczniemy zabieg.",
-    },
+    "Darmowa konsultacja ze stylistą przed zabiegiem",
+    "Kameralne warunki i indywidualne podejście",
+    "Wiedza trychologiczna i jasny cennik",
   ],
 };
 
-export type ServiceCategory = {
-  name: string;
-  services: { name: string; duration: string; price: string; note?: string }[];
+export const rating = {
+  score: "5.0",
+  count: 673,
+  source: "Booksy",
 };
-export const serviceCategories: ServiceCategory[] = [
+
+export const wallOfLove = [
   {
-    name: "Koloryzacja",
-    services: [
-      { name: "Farbowanie odrostów", duration: "2 godz.", price: "od 300 zł" },
-      { name: "farbowanie odrosów + strzyżenie lub model", duration: "2 godz.", price: "od 375 zł" },
-      { name: "Farbowanie odrostów + zabieg na włosy + model", duration: "2 godz.", price: "od 450 zł" },
-      { name: "odrosty+strzyżenie+modelowanie+zabieg na włosy", duration: "2.5 godz.", price: "od 550 zł" },
+    name: "Paulina",
+    source: "Booksy",
+    text: "Zdecydowanie najlepszy fryzjer! Od lat wracam z ogromną przyjemnością i za każdym razem jestem zachwycona efektem. Blond zawsze wychodzi perfekcyjnie — piękny, naturalny odcień, dokładnie taki, jakiego oczekuję. Pełen profesjonalizm, dbałość o każdy szczegół i świetna atmosfera.",
+  },
+  {
+    name: "Paula",
+    source: "Booksy",
+    text: "Wspaniała wizyta. Byłam pierwszy raz u pana Eryka, przy okazji wizyty w Poznaniu i byłam zachwycona. Bardzo dokładny wywiad, duża wiedza trychologiczna, doradztwo na wysokim poziomie. Dziękuję jeszcze raz za miłe doświadczenie w kameralnych warunkach.",
+  },
+  {
+    name: "Ilona",
+    source: "Booksy",
+    text: "Salon bardzo przytulny, jest świetna atmosfera. Stylista bardzo konkretny i rzeczowy. W salonie łączymy przyjemne z pożytecznym — odpoczynek, komfort i piękny efekt koloryzacji.",
+  },
+  {
+    name: "Natalia",
+    source: "Booksy",
+    text: "Jestem zachwycona efektem, który uzyskaliśmy na pierwszej wizycie. Przemiła atmosfera, profesjonalna wiedza i podejście. Polecam serdecznie i do zobaczenia!",
+  },
+  {
+    name: "K. Helena",
+    source: "Booksy",
+    text: "Jak zawsze idealnie — zgodnie z oczekiwaniami. Każdy niuans został uwzględniony i finalny efekt jest dla mnie satysfakcjonujący. Atmosfera w salonie wspaniała.",
+  },
+  {
+    name: "Kamila",
+    source: "Booksy",
+    text: "Bardzo polecam! Pięknie wykonana przemiana z ciemnego czekoladowego brązu na jasny z refleksami.",
+  },
+];
+
+export const testimonials = wallOfLove;
+
+export const painPoints = [
+  {
+    concern:
+      "„Boję się, że kolor po rozjaśnianiu wyjdzie żółty albo zniszczy włosy”",
+    solution:
+      "Specjalizujemy się w zaawansowanych technikach (Airtouch, Shatush, Baleyage) oraz dekoloryzacji Black Off — z dokładnym wywiadem i doborem pigmentu pod Twój naturalny odcień.",
+  },
+  {
+    concern:
+      "„Nie wiem, ile dokładnie zapłacę — ceny na koniec bywają loterią”",
+    solution:
+      "Wszystkie widełki cenowe według długości włosów są jawne już na etapie rezerwacji. Przed rozpoczęciem zabiegu potwierdzamy plan i koszt podczas konsultacji.",
+  },
+  {
+    concern:
+      "„Mój problem ze skórą głowy i wypadaniem włosów jest ignorowany”",
+    solution:
+      "Łączymy fryzjerstwo z wiedzą trychologiczną. Możesz umówić się na pełną konsultację trychologiczną (1 godz.), aby dobrać pielęgnację i zabiegi do realnych potrzeb włosów.",
+  },
+  {
+    concern: "„Nie lubię gwaru i pośpiechu w dużych salonach”",
+    solution:
+      "Saint Hair to kameralna przestrzeń w centrum Poznania. Skupiamy się w 100% na Tobie, żeby wizyta była chwilą wytchnienia od codzienności.",
+  },
+];
+
+export const serviceCategories = [
+  {
+    id: "koloryzacja",
+    label: "Koloryzacje",
+    items: [
+      {
+        name: "Tonowanie / pigmentacja",
+        duration: "1–1,5 godz.",
+        price: "od 290 zł",
+        note: "Krótkie 290 zł · Średnie 300 zł · Długie 310 zł · B. długie/gęste 320 zł",
+      },
+      {
+        name: "Koloryzacja jednolita (bez rozjaśniania)",
+        duration: "2–2,5 godz.",
+        price: "od 300 zł",
+        note: "Krótkie 300 zł · Średnie 330 zł · Długie 360 zł · B. długie 400 zł+",
+      },
+      {
+        name: "Koloryzacja wielotonowa / Baleyage / Refleksy",
+        duration: "3–4,5 godz.",
+        price: "od 530 zł",
+        note: "Krótkie 530 zł · Średnie 650 zł · Długie 690 zł · B. długie 750 zł",
+      },
+      {
+        name: "Koloryzacja metodą Shatush",
+        duration: "3–3,5 godz.",
+        price: "od 550 zł",
+        note: "Krótkie 550 zł · Średnie 610 zł · Długie 660 zł",
+      },
+      {
+        name: "Refleksy metodą Airtouch",
+        duration: "6 godz.",
+        price: "850 zł",
+      },
+      {
+        name: "Dekoloryzacja + koloryzacja",
+        duration: "3–4 godz.",
+        price: "od 520 zł",
+        note: "Krótkie 520 zł · Średnie 580 zł · Długie 670 zł · B. długie 720 zł+",
+      },
+      {
+        name: "Black Off (ściągnięcie farby + koloryzacja)",
+        duration: "5–6,5 godz.",
+        price: "od 800 zł+",
+        note: "Jednolita od 800 zł+ · Airtouch od 1 450 zł+",
+      },
+      {
+        name: "SOS dla włosów — naprawa nieudanej koloryzacji",
+        duration: "5 godz.",
+        price: "od 1 000 zł+",
+      },
     ],
   },
   {
-    name: "Strzyżenie i stylizacja",
-    services: [
-      { name: "Strzyżenie damskie ", duration: "1 godz.", price: "od 125 zł" },
-      { name: "Strzyżenie męskie", duration: "30 min", price: "od 110 zł" },
-      { name: "Modelowanie", duration: "30 min", price: "od 100 zł" },
-      { name: "Strzyżenie + modelowanie damskie", duration: "1 godz.", price: "od 200 zł" },
+    id: "strzyzenie",
+    label: "Strzyżenie i modelowanie",
+    items: [
+      {
+        name: "Strzyżenie damskie + modelowanie (krótkie do ucha)",
+        duration: "1 godz.",
+        price: "180 zł",
+      },
+      {
+        name: "Strzyżenie damskie + modelowanie (średnie i długie)",
+        duration: "1 godz.",
+        price: "200 zł",
+      },
+      {
+        name: "Strzyżenie damskie + modelowanie (b. gęste / długie)",
+        duration: "1 godz. 15 min",
+        price: "240 zł",
+      },
+      {
+        name: "Modelowanie",
+        duration: "30–45 min",
+        price: "od 90 zł",
+        note: "Krótkie 90 zł · Średnie 100 zł · Długie 130 zł · B. długie/gęste 160 zł",
+      },
     ],
   },
   {
-    name: "Pielęgnacja i zabiegi",
-    services: [
-      { name: "Zabieg pielęgnacyjny OLAPLEX", duration: "1,5 godz.", price: "od 200 zł" },
+    id: "zabiegi",
+    label: "Zabiegi na włosy",
+    items: [
+      {
+        name: "Keratynowe prostowanie (średnie)",
+        duration: "3 godz. 30 min",
+        price: "od 340 zł+",
+      },
+      {
+        name: "Keratynowe prostowanie (długie)",
+        duration: "3 godz. 30 min",
+        price: "od 370 zł+",
+      },
+      {
+        name: "Keratynowe prostowanie (bardzo długie / gęste)",
+        duration: "4 godz.",
+        price: "od 420 zł+",
+      },
+      {
+        name: "Zabieg nadający objętość",
+        duration: "1 godz. 40 min",
+        price: "600 zł",
+      },
+      {
+        name: "Regeneracja włosów przedłużanych",
+        duration: "1 godz. 30 min",
+        price: "od 250 zł+",
+      },
+      {
+        name: "Keratynowe przedłużanie włosów",
+        duration: "4 godz. 30 min",
+        price: "Wycena ind.",
+      },
     ],
   },
   {
-    name: "Trwałe prostowanie/zabieg na włosy",
-    services: [
-      { name: "Zabieg GK Best - Keratynowe Prostowanie", duration: "3 godz.", price: "od 600 zł" },
-      { name: "Nanoplastia innowacyjny zabieg prostujacy włosy", duration: "3,5 godz.", price: "od 750 zł" },
-      { name: "DECIBEL - zabieg zwiększający objętość włosów", duration: "1,5 godz", price: "od 375 zł" },
+    id: "konsultacje",
+    label: "Konsultacje",
+    items: [
+      {
+        name: "Konsultacja ze stylistą",
+        duration: "15 min",
+        price: "Darmowa",
+        note: "Rekomendujemy umawianie telefoniczne",
+      },
+      {
+        name: "Konsultacja trychologiczna",
+        duration: "1 godz.",
+        price: "150 zł",
+      },
     ],
   },
 ];
 
-export type ValueProp = { icon: string; title: string; benefit: string };
-export const valueProps: ValueProp[] = [
+export const valueProps = [
   {
-    icon: "flask",
-    title: "Kosmetyki Kevin.Murphy",
-    benefit: "Trwały kolor i blask bez przesuszania włosa — nawet po kilku rozjaśnieniach.",
+    icon: "sparkles",
+    title: "Zaawansowane techniki koloryzacji",
+    description:
+      "Airtouch, Shatush, Baleyage, dekoloryzacje Black Off oraz naprawy nieudanych koloryzacji (SOS).",
   },
   {
-    icon: "clipboard",
-    title: "Wycena przed zabiegiem",
-    benefit: "Znasz cenę, zanim zasiądziesz na fotelu. Zero niespodzianek przy kasie.",
+    icon: "shield",
+    title: "Ocena 5.0 z 673 opinii",
+    description:
+      "Setki potwierdzonych wizyt na Booksy — klientki wracają za naturalne blondy i dbałość o detale.",
+  },
+  {
+    icon: "award",
+    title: "Wiedza trychologiczna",
+    description:
+      "Dokładny wywiad przed zabiegiem i możliwość pełnej konsultacji trychologicznej na miejscu.",
   },
   {
     icon: "map",
-    title: "Pasaż Rondo — łatwy dojazd i parking",
-    benefit: "Wizyta w centrum Poznania bez krążenia w poszukiwaniu miejsca parkingowego.",
-  },
-];
-export const firstVisitSteps = [
-  {
-    number: "01",
-    title: "Szybka rezerwacja na Booksy",
-    text: "Wybierz usługę, stylistę i dogodny termin online. Jeśli wahasz się między usługami, wybierz darmową konsultację.",
-  },
-  {
-    number: "02",
-    title: "Indywidualny dobór koloru i zabiegu",
-    text: "Na miejscu omawiamy Twoje oczekiwania, sprawdzamy kondycję włosa i prezentujemy wiążącą wycenę przed pierwszym cięciem.",
-  },
-  {
-    number: "03",
-    title: "Efekt na długo + plan pielęgnacji do domu",
-    text: "Wychodzisz z kolorem i fryzurą utrzymującą formę, a do tego z listą produktów, które przedłużą efekt między wizytami.",
+    title: "Kameralnie w sercu Poznania",
+    description:
+      "Przytulna przestrzeń przy ul. Piekary 13B/28 (Stare Miasto) stworzona z myślą o Twoim komforcie.",
   },
 ];
 
-export type Faq = { question: string; answer: string };
-export const faq: Faq[] = [
+export const firstVisitSteps = [
   {
-    question: "Czy przed pierwszą koloryzacją potrzebna jest konsultacja?",
-    answer:
-      "Tak — i jest ona wliczana w cenę zabiegu. Podczas konsultacji sprawdzamy kondycję włosa, ustalamy docelowy odcień i podajemy dokładną wycenę. Konsultację można umówić osobno przez Booksy lub zrobić ją na miejscu przed zabiegiem.",
+    step: "01",
+    title: "Konsultacja i wywiad",
+    description:
+      "Rozmawiamy o Twoich oczekiwaniach, historii koloryzacji i kondycji włosów — bez pośpiechu.",
   },
   {
-    question: "Jak przygotować się do wizyty?",
-    answer:
-      "Przyjdź z suchymi, nieprzemoczonymi włosami (2–3 dni po myciu to optymalnie). Warto przynieść zdjęcia efektu, który chcesz osiągnąć — dzięki temu rozmowa o kolorze jest konkretna od pierwszej minuty.",
+    step: "02",
+    title: "Plan i jasna wycena",
+    description:
+      "Dobieramy technikę (np. Airtouch, Shatush lub tonowanie) i potwierdzamy dokładny koszt przed startem.",
   },
   {
-    question: "Czy można płacić kartą?",
-    answer:
-      "Tak, w salonie przyjmujemy płatności kartą, BLIK-iem i gotówką. Nie musisz mieć przy sobie gotówki.",
+    step: "03",
+    title: "Zabieg w kameralnej atmosferze",
+    description:
+      "Relaksujesz się, podczas gdy my dbamy o każdy szczegół koloru, strzyżenia i stylizacji.",
+  },
+];
+
+export const team = [
+  {
+    name: "Eryk",
+    role: "Główny Stylista & Kolorysta",
+    description:
+      "Specjalista od naturalnych blondów, wielotonowych koloryzacji (Airtouch, Shatush, Baleyage) oraz dekoloryzacji. Łączy fryzjerstwo z wiedzą trychologiczną.",
+    photo: "1506794778202-cad84cf45f1d", // podmień na prawdziwe zdjęcie z IG/Booksy jeśli jest
+    bookingUrl: booksyUrl,
+  },
+];
+
+export const faq = [
+  {
+    q: "Czy przed pierwszą koloryzacją potrzebna jest konsultacja?",
+    a: "W przypadku większych zmian (np. dekoloryzacja, Black Off, naprawa koloru) rekomendujemy darmową 15-minutową konsultację ze stylistą, najlepiej umówioną telefonicznie.",
   },
   {
-    question: "Jak odwołać lub przesunąć termin?",
-    answer:
-      "Najprościej przez link w potwierdzeniu Booksy lub telefonicznie pod numerem 537 379 499. Prosimy o odwołanie najpóźniej 24 godziny przed wizytą — wtedy inna osoba zdoła zarezerwować ten termin.",
+    q: "Czy wykonujecie konsultacje trychologiczne?",
+    a: "Tak — oferujemy pełną, godzinną konsultację trychologiczną w cenie 150 zł.",
   },
   {
-    question: "Gdzie zaparkować w pobliżu salonu?",
-    answer:
-      "Jesteśmy w Pasażu Rondo (ul. Zamenhofa 133) — bezpośrednio pod galerią znajduje się parking podziemny, a salon leży 3 minuty od przystanków Rondo Kaponiera.",
+    q: "Jak odwołać lub przesunąć termin wizyty?",
+    a: "Termin możesz wygodnie zmienić lub odwołać bezpośrednio przez aplikację Booksy zgodnie z zasadami anulowania rezerwacji.",
+  },
+  {
+    q: "Gdzie znajduje się salon?",
+    a: "Znajdziesz nas w samym centrum Poznania (Stare Miasto), przy ul. Piekary 13B/28.",
   },
 ];
 
 export const finalRecap = {
-  heading: "Gotowa na włosy, z których w końcu będziesz w 100% zadowolona?",
-  subheading:
-    "Umów konsultację lub od razu zarezerwuj termin na Booksy — resztę dopasujemy na miejscu.",
-  ctaLabel: "Zarezerwuj wizytę na Booksy",
-  fuds: ["Bezpieczna rezerwacja Booksy", "Wycena przed zabiegiem", "Łatwy dojazd i parking"],
+  headline: "Gotowa na włosy, z których w końcu będziesz w 100% zadowolona?",
+  subheadline:
+    "Umów darmową konsultację lub od razu zarezerwuj termin na Booksy — resztę dopasujemy w kameralnej atmosferze.",
+  cta: "Zarezerwuj wizytę na Booksy",
+  fuds: [
+    "5.0 · 673 opinie na Booksy",
+    "Darmowa konsultacja ze stylistą",
+    "Stare Miasto, ul. Piekary 13B/28",
+  ],
 };
-
-export const team = [
-  {
-    name: "Jakub Wujec",
-    role: "Mistrz Fryzjerstwa",
-    description:
-      "Nowoczesne techniki strzyżeń i koloryzacji. Pasja, doświadczenie i dbałość o każdy detal.",
-    photo: "1560250097-0b93528c311a",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/2994#ba_s=seo",
-  },
-  {
-    name: "Anna Wujec",
-    role: "Kosmetolog",
-    description:
-      "Wizaż, makijaż ślubny i wieczorowy. Pielęgnacja urody i zdrowia w najlepszych rękach.",
-    photo: "1580489944761-15a19d654956",
-    bookingUrl: "Zadzwon aby zapisac sie do Ani",
-  },
-  {
-    name: "Patrycja Księżopolska",
-    role: "Barber",
-    description:
-      "Klasyka, prostota i elegancja w męskim fryzjerstwie. Styl, który nigdy nie przemija.",
-    photo: "1534528741775-53994a69daeb",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/17231#ba_s=seo",
-  },
-  {
-    name: "Bartosz Grzyb",
-    role: "Stylista Fryzur",
-    description: "Szkolony m.in. w akademii Vidal Sassoon. Zmiana wizerunku i stylu z charakterem.",
-    photo: "1500648767791-00dcc994a43e",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/3008#ba_s=seo",
-  },
-  {
-    name: "Filip Ratajczak",
-    role: "Barber",
-    description: "Praktyczne fryzury z lekkim pazurem oraz precyzyjna pielęgnacja brody.",
-    photo: "1519085360753-af0119f7cbe7",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/77500#ba_s=seo",
-  },
-  {
-    name: "Paulina Ogińska",
-    role: "Stylista Fryzur",
-    description: "Koloryzacje i pielęgnacja. Inspiracje z pokazów mody i najnowszych trendów.",
-    photo: "1524504388940-b1c1722653e1",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/7826#ba_s=seo",
-  },
-  {
-    name: "Olivier Łuszczewski",
-    role: "Barber",
-    description: "Zadbana fryzura i broda w relaksującej atmosferze. Chwila tylko dla Ciebie.",
-    photo: "1506794778202-cad84cf45f1d",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/115343#ba_s=seo",
-  },
-  {
-    name: "Magda Ziętkiewicz",
-    role: "Stylista Fryzur",
-    description: "Koloryzacje i pielęgnacja włosów. Piękno podkreślone indywidualnym podejściem.",
-    photo: "1544005313-94ddf0286df2",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/22832#ba_s=seo",
-  },
-  {
-    name: "Oliwier Wachowiak",
-    role: "Barber",
-    description:
-      "Połączenie funkcjonalności z elegancją. Fryzura dopasowana do Twojego rytmu dnia.",
-    photo: "1535713875002-d1d0cf377fde",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/472686#ba_s=seo",
-  },
-  {
-    name: "Kamil Księżopolski",
-    role: "Stylista Fryzur",
-    description: "Koloryzacja, stylizacja i makijaż okolicznościowy. Kreatywność bez kompromisów.",
-    photo: "1506794778202-cad84cf45f1d",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/111427#ba_s=seo",
-  },
-  {
-    name: "Laura Żychlińska",
-    role: "Stylista Fryzur",
-    description:
-      "Koloryzacja, pielęgnacja i indywidualne podejście. Wydobywanie naturalnego piękna.",
-    photo: "1524250502761-1ac6f2e30d43",
-    bookingUrl:
-      "https://booksy.com/pl-pl/1444_salon-j-wujec_fryzjer_15608_poznan/staffer/442380#ba_s=seo",
-  },
-];
 
 export const contactSchema = z.object({
   name: z.string().trim().min(2).max(100),
@@ -317,7 +329,9 @@ export const contactSchema = z.object({
   specialist: z
     .string()
     .refine(
-      (value) => value === "Dowolny specjalista" || team.some((person) => person.name === value),
+      (value) =>
+        value === "Dowolny specjalista" ||
+        team.some((person) => person.name === value),
     ),
   message: z.string().trim().max(3000),
   trap: z.string().max(200).default(""),
