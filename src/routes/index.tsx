@@ -512,16 +512,16 @@ useEffect(() => {
             <div className="wrap">
               <div className="section-heading">
                 <div>
-                  <span className="eyebrow">LUDZIE Z PASJĄ</span>
-                  <Reveal as="h2">
-                    Poznaj <em>nasz zespół</em>
-                  </Reveal>
-                </div>
-                <p>
-                  Różne osobowości. Wspólna pasja.
-                  <br />
-                  Wybierz swojego stylistę przy rezerwacji.
-                </p>
+                  <span className="eyebrow">TWÓJ STYLISTA</span>
+              <Reveal as="h2">
+                Poznaj <em>Eryka</em>
+              </Reveal>
+            </div>
+            <p>
+              Indywidualne podejście i pełne skupienie na Twoich włosach.
+              <br />
+              Zarezerwuj wizytę bezpośrednio u Eryka.
+            </p>
               </div>
               <StaggerGroup className="team-grid">
                 {team.map((person, index) => (
