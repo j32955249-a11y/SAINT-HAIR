@@ -9,13 +9,14 @@
 ## Brand personality & voice
 
 - Boutique, luxurious, warm; benefit-driven Polish copy emphasizing trust: individual pricing before treatment, expert colorists, aftercare plans.
-- Direction evolved toward a "luxury beauty magazine" feel (per user request) — editorial typography + paper-grain texture, without changing section layout or logic.
+- Direction evolved toward a "luxury beauty magazine" feel — editorial typography + paper-grain texture, without changing section layout or logic.
+- Grain texture intent: should feel like matte-paper texture on a cream background, subtle but perceptible.
 
 ## Visual design & UX direction
 
-- Luxury palette: gold accents + dark graphite.
+- Luxury palette: gold accents + dark graphite; grain overlay tuned for a cream-background matte-paper effect.
 - Typography (Google Fonts): Cormorant Garamond (400/500/600 + italic) for h1–h3 and `.eyebrow` section headings; Plus Jakarta Sans (400/500/600) for body, menu, pricing, buttons.
-- Fixed full-page grain overlay: SVG feTurbulence/fractalNoise, opacity 0.03, `pointer-events: none`, fixed inset-0 z-50 — magazine-paper effect.
+- Fixed full-page grain overlay: SVG feTurbulence/fractalNoise, opacity 0.08, `mix-blend-mode: multiply`, `pointer-events: none`, fixed inset-0 z-50 — matte-paper effect on cream background (user-tuned; keep these exact values).
 - Animation system (Framer Motion), "modern luxury" — calm, not excessive:
   - Shared easing `[0.22, 1, 0.36, 1]`, durations 0.6–0.8s.
   - `src/components/Reveal.tsx`: scroll-reveal wrapper (`y: 24→0`, fade, `viewport={{ once: true, amount: "some" }}`), optional `delay`/`className`; `StaggerGroup`/`StaggerItem` variants (~0.08s per card).
@@ -27,6 +28,7 @@
 ## Decisions, constraints & rationale
 
 - All content sourced from the salon data file (typed fields) — edit data, page updates automatically; do not change copy, colors, `BeforeAfterSlider`, `MobileStickyBar`, or data fetching during refactors.
+- Grain overlay: user explicitly requested opacity 0.08 + `mix-blend-mode: multiply`; multiply darkens light backgrounds — may be more visible on dark sections, offer to soften if needed.
 - Grid over carousel for trust/visibility.
 - Before/after and portrait images are stock placeholders pending real URLs.
 - Framework: Vite + React; deps installed via bun.
@@ -36,4 +38,4 @@
 
 - Verify real location, phone, Booksy URL, rating/review count (currently placeholders in data file).
 - Replace stock before/after and team photos with authentic images.
-- Grain overlay intensity (0.03) not yet user-reviewed; may need adjustment.
+- Grain at 0.08 + multiply not yet user-confirmed in preview; may need rebalancing, especially on dark sections.
