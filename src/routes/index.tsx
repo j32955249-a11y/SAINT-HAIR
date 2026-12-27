@@ -463,7 +463,6 @@ useEffect(() => {
                     Zobacz, <em>co możemy zrobić</em> dla Twoich włosów
                   </Reveal>
                 </div>
-                <p>Przesuń suwak, żeby zobaczyć efekt przed i po wizycie w salonie.</p>
               </div>
               <StaggerGroup className="value-grid">
                 {valueProps.map((v) => {
