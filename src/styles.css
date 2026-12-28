@@ -180,4 +180,37 @@ footer { background:var(--primary); color:var(--primary-foreground); } .footer-m
  .sticky-book { flex:1; }
  footer { padding-bottom:68px; }
 }
-
+/* Marquee (płynący pasek) */
+.marquee-bar {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  overflow: hidden;
+  white-space: nowrap;
+  border-top: 1px solid color-mix(in oklch, var(--primary-foreground) 12%, transparent);
+  border-bottom: 1px solid color-mix(in oklch, var(--primary-foreground) 12%, transparent);
+  padding-block: 16px;
+}
+.marquee-track {
+  display: inline-flex;
+  animation: marquee-scroll 34s linear infinite;
+  will-change: transform;
+}
+.marquee-bar:hover .marquee-track {
+  animation-play-state: paused;
+}
+.marquee-track span {
+  font-size: 10px;
+  letter-spacing: 2.2px;
+  font-weight: 500;
+  padding-right: 12px;
+}
+.marquee-track i {
+  color: var(--gold);
+  font-style: normal;
+  margin-inline: 10px;
+  font-size: 13px;
+}
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
