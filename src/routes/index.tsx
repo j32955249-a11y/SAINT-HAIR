@@ -327,16 +327,16 @@ useEffect(() => {
           <div className="marquee-bar" aria-hidden="true">
             <div className="marquee-track">
               <span>
-                DAVINES <i>·</i> GOLDWELL <i>·</i> AIRTOUCH <i>·</i> KERATYNOWE SPA <i>·</i>{" "}
-                STRZYŻENIA DAMSKIE, MĘSKIE I DZIECIĘCE <i>·</i> PARKING ZA SZLABANEM <i>·</i>{" "}
-                BEZ BARIER ARCHITEKTONICZNYCH <i>·</i> KĄCIK ZABAW DLA DZIECI <i>·</i>{" "}
-                UL. NIEDZIAŁKOWSKIEGO 24, POZNAŃ <i>·</i>{" "}
+                5.0 · 673 OPINIE NA BOOKSY <i>·</i> AIRTOUCH <i>·</i> SHATUSH <i>·</i>{" "}
+                BALEYAGE <i>·</i> DEKOLORYZACJA BLACK OFF <i>·</i>{" "}
+                KONSULTACJA TRYCHOLOGICZNA <i>·</i> KERATYNOWE PROSTOWANIE <i>·</i>{" "}
+                STARE MIASTO, UL. PIEKARY 13B/28, POZNAŃ <i>·</i>{" "}
               </span>
               <span>
-                DAVINES <i>·</i> GOLDWELL <i>·</i> AIRTOUCH <i>·</i> KERATYNOWE SPA <i>·</i>{" "}
-                STRZYŻENIA DAMSKIE, MĘSKIE I DZIECIĘCE <i>·</i> PARKING ZA SZLABANEM <i>·</i>{" "}
-                BEZ BARIER ARCHITEKTONICZNYCH <i>·</i> KĄCIK ZABAW DLA DZIECI <i>·</i>{" "}
-                UL. NIEDZIAŁKOWSKIEGO 24, POZNAŃ <i>·</i>{" "}
+                5.0 · 673 OPINIE NA BOOKSY <i>·</i> AIRTOUCH <i>·</i> SHATUSH <i>·</i>{" "}
+                BALEYAGE <i>·</i> DEKOLORYZACJA BLACK OFF <i>·</i>{" "}
+                KONSULTACJA TRYCHOLOGICZNA <i>·</i> KERATYNOWE PROSTOWANIE <i>·</i>{" "}
+                STARE MIASTO, UL. PIEKARY 13B/28, POZNAŃ <i>·</i>{" "}
               </span>
             </div>
           </div>
