@@ -323,7 +323,23 @@ useEffect(() => {
               </a>
             </div>
           </section>
-
+{/* PŁYNĄCY PASEK (MARQUEE) */}
+          <div className="marquee-bar" aria-hidden="true">
+            <div className="marquee-track">
+              <span>
+                DAVINES <i>·</i> GOLDWELL <i>·</i> AIRTOUCH <i>·</i> KERATYNOWE SPA <i>·</i>{" "}
+                STRZYŻENIA DAMSKIE, MĘSKIE I DZIECIĘCE <i>·</i> PARKING ZA SZLABANEM <i>·</i>{" "}
+                BEZ BARIER ARCHITEKTONICZNYCH <i>·</i> KĄCIK ZABAW DLA DZIECI <i>·</i>{" "}
+                UL. NIEDZIAŁKOWSKIEGO 24, POZNAŃ <i>·</i>{" "}
+              </span>
+              <span>
+                DAVINES <i>·</i> GOLDWELL <i>·</i> AIRTOUCH <i>·</i> KERATYNOWE SPA <i>·</i>{" "}
+                STRZYŻENIA DAMSKIE, MĘSKIE I DZIECIĘCE <i>·</i> PARKING ZA SZLABANEM <i>·</i>{" "}
+                BEZ BARIER ARCHITEKTONICZNYCH <i>·</i> KĄCIK ZABAW DLA DZIECI <i>·</i>{" "}
+                UL. NIEDZIAŁKOWSKIEGO 24, POZNAŃ <i>·</i>{" "}
+              </span>
+            </div>
+          </div>
           {/* 2. WALL OF LOVE */}
           <section className="section love-section" id="opinie">
             <div className="wrap">
