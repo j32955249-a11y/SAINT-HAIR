@@ -69,23 +69,29 @@ import { Reveal, StaggerGroup, StaggerItem, EASE } from "@/components/Reveal";
 import { submitContact } from "@/lib/contact.functions";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
+head: () => ({
     meta: [
-      { title: "SAINT HAIR Poznań — Fryzjerstwo, barbering i kosmetologia | Poznań" },
+      { title: "SAINT HAIR Poznań — Fryzjerstwo, Blond & AirTouch | Stare Miasto" },
       {
         name: "description",
         content:
-          "Świetlisty blond i zdrowe włosy bez kompromisów. Salon fryzjerski w Pasażu Rondo, Poznań. Rezerwacja online na Booksy.",
+          "Świetlisty blond, AirTouch, Shatush i zdrowe włosy bez kompromisów. Salon fryzjerski w Pasażu Rondo (ul. Piekary 13B/28, Poznań). 5.0/5.0 (673 opinie na Booksy).",
       },
-      { property: "og:title", content: "SAINT HAIR Poznań — Twój styl. Nasza pasja." },
+      { property: "og:title", content: "SAINT HAIR Poznań — Fryzjerstwo, Blond & AirTouch" },
       {
         property: "og:description",
         content:
-          "Fryzjerstwo i kosmetologia. Umów wizytę na Booksy.",
+          "Fryzjerstwo, barbering i kosmetologia w Pasażu Rondo w Poznaniu. Ocena 5.0/5.0 na Booksy. Umów wizytę online.",
       },
       { property: "og:type", content: "website" },
       { property: "og:image", content: heroImage },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "SAINT HAIR Poznań — Fryzjerstwo & Kosmetologia" },
+      {
+        name: "twitter:description",
+        content:
+          "Świetlisty blond, AirTouch i zdrowe włosy bez kompromisów. Pasaż Rondo, Poznań. 5.0/5.0 na Booksy.",
+      },
       { name: "twitter:image", content: heroImage },
     ],
   }),
